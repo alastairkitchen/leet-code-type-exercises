@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TypeScript Exercise Runner</title>
+    <link rel="stylesheet" href="/app.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>TypeScript Exercise Runner</h1>
+      <p>Choose an exercise, then run it. Results appear in Chrome DevTools Console.</p>
+      <div class="runner">
+        <label for="exercise">Exercise</label>
+        <select id="exercise"></select>
+        <button id="run" type="button">Run exercise</button>
+      </div>
+      <p id="status" role="status" aria-live="polite">Loading exercises…</p>
+    </main>
+  </body>
+</html>
